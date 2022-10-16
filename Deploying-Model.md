@@ -1,0 +1,2 @@
+Deploying the models will require saving the variables relvent to the models. This is the trained models themselves, as well as the pre-processing variables (encoders and train__mode (the 
+- We use joblib for this
