@@ -1,0 +1,1 @@
+If you look at a distribution plot and the there is a long tail (in either direction) the data is skewed in that direction.
