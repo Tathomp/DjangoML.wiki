@@ -1,3 +1,7 @@
+# One Hot Encoding vs Label Encoding
+
+Label encoding tends to make it look like that certain categorical data is 'more important' than others. This isn't a problem if the categorial data is an ordinal variable. One hot encodiing on other hand requires a new variable for every category. So, a 100 categories means 100 new variables
+
 # Filling in missing data
 
 It's commmon for real world data sets to be missing data. A wide variety of approaches for filling in these missing data are avaliable. Filling in missing data is important for models to learn from incomplete data sets
